@@ -2,20 +2,23 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Sparkles, LayoutDashboard, TrendingUp, User, BookOpen, FileText } from 'lucide-react';
+import { Sparkles, LayoutDashboard, TrendingUp, User, BookOpen, FileText, Wand2, Radar, Bookmark } from 'lucide-react';
 
 const nav = [
   { label: 'Dashboard', href: '/', icon: LayoutDashboard },
   { label: 'Viral Content Finder', href: '/research', icon: TrendingUp },
   { label: 'Profile Analyzer', href: '/profile', icon: User },
   { label: 'Transcript Extractor', href: '/transcript', icon: FileText },
+  { label: 'Reel Matcher', href: '/matcher', icon: Wand2 },
+  { label: 'Find Similar', href: '/similar', icon: Radar },
+  { label: 'Client Boards', href: '/boards', icon: Bookmark },
 ];
 
 export default function Sidebar() {
   const pathname = usePathname();
 
   return (
-    <aside className="flex h-screen w-56 shrink-0 flex-col border-r border-zinc-800/60 bg-[#080b11]">
+    <aside className="flex h-full w-56 shrink-0 flex-col border-r border-zinc-800/60 bg-[#080b11]">
       {/* Logo */}
       <div className="flex items-center gap-2.5 border-b border-zinc-800/60 px-4 py-4">
         <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-linear-to-tr from-violet-600 to-fuchsia-500 shadow-lg shadow-violet-500/20">

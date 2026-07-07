@@ -3,13 +3,13 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { User } from 'lucide-react';
-import ResultsTable from '../research/ResultsTable';
+import ResultsTable, { type ResultItem } from '../research/ResultsTable';
 
 export default function ProfilePage() {
   const [url, setUrl] = useState('');
   const [contentType, setContentType] = useState('reels');
   const [resultsLimit, setResultsLimit] = useState(30);
-  const [results, setResults] = useState<any[]>([]);
+  const [results, setResults] = useState<ResultItem[]>([]);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
 

@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Search, SlidersHorizontal } from 'lucide-react';
-import ResultsTable from './ResultsTable';
+import ResultsTable, { type ResultItem } from './ResultsTable';
 
 type FormState = {
   query: string;
@@ -29,7 +29,7 @@ const defaultForm: FormState = {
 
 export default function ResearchPage() {
   const [form, setForm] = useState<FormState>(defaultForm);
-  const [results, setResults] = useState<any[]>([]);
+  const [results, setResults] = useState<ResultItem[]>([]);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [showFilters, setShowFilters] = useState(false);

@@ -1,4 +1,4 @@
-type ResultItem = {
+export type ResultItem = {
   id: string;
   type: string;
   caption: string;
